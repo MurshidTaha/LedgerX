@@ -46,3 +46,13 @@ It requires the user to review statement mappings. Live bank synchronization,
 shared budgeting, encrypted cloud storage and multi-currency conversion are
 future extensions. A public static demo can be used without sending
 transaction data to a backend.
+
+## Public release
+
+- Live application: https://tahagillani-ledgerx.static.hf.space/
+- Source: https://github.com/MurshidTaha/LedgerX
+- Public browser check imported a synthetic statement ($1,000 income and
+  $52.25 expenses), verified $947.75 net cash flow, persistence and mobile
+  layout, with no cross-origin requests detected.
+- GitHub Actions run 52053474752 passed all eight tests.
+- Hosted using a free Hugging Face Static Space. Cost zero.

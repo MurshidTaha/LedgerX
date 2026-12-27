@@ -42,3 +42,13 @@ Local storage can be cleared by the browser; backup/restore is supported.
 Real statement-style CSV import and duplicate prevention, accurate calculations,
 budget progress, editable entries, data export/backup, public browser tests,
 zero-cost deployment and documented portfolio case study.
+
+## Release verification
+
+Public: https://tahagillani-ledgerx.static.hf.space/
+Repository: https://github.com/MurshidTaha/LedgerX
+Eight unit tests and full desktop browser checks passed, including statement
+preview/deduplication, edit/delete, budgets, transfers, backup restore, export,
+workspace isolation and persistence. Public browser test verified exact
+synthetic cash-flow totals, local persistence, mobile layout and no external
+requests. Zero-cost static hosting. Screenshot and case study complete.

@@ -50,3 +50,14 @@ financial data without sending it to servers. Browser storage can be cleared;
 use JSON backups to move or preserve data.
 
 See PLAN.md and CASE_STUDY.md for scope and verification.
+
+## Live application
+
+https://tahagillani-ledgerx.static.hf.space/
+
+![LedgerX sample dashboard](docs/dashboard.png)
+
+Verified public browser import with $1,000 income and $52.25 expenses,
+resulting in $947.75 net cash flow. The data persisted after reload, mobile
+viewport passed, and no external network requests occurred during the
+tested finance workflow.
