@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LedgerX — Personal finance workspace</title><link rel="stylesheet" href="styles.css"></head>
+<body>
+<div class="shell">
+<aside class="sidebar">
+<a class="brand" href="./"><span class="logo">L</span><strong>LedgerX<span>.</span></strong></a>
+<div class="workspace"><div class="workspace-icon">P</div><div><b id="workspace-label">Sample workspace</b><small>Personal ledger</small></div></div>
+<nav id="nav"><button data-view="overview" class="active"><span>▦</span> Overview</button><button data-view="transactions"><span>≡</span> Transactions</button><button data-view="budgets"><span>◉</span> Budgets</button><button data-view="import"><span>↥</span> Import statement</button><button data-view="settings"><span>⚙</span> Settings & backup</button></nav>
+<div class="sidebar-bottom"><div class="privacy"><span class="lock">◇</span><b>Stored on this device</b><p>Transaction files are processed in your browser.</p></div><a href="https://github.com/MurshidTaha/LedgerX">View source on GitHub ↗</a></div>
+</aside>
+<main class="main">
+<header class="topbar"><div class="breadcrumbs">Workspace <span>/</span> <span id="crumb">Overview</span></div><div class="top-actions"><button id="workspace-switch" class="secondary">Switch to personal</button><button id="add" class="primary">+ Add transaction</button></div></header>
+<div class="content">
+<div class="sample-notice" id="sample-notice"><span>Sample data</span> Explore the example ledger. Switch to personal to use your own records.</div>
+<div class="page-title"><div><h1 id="title">Monthly overview</h1><p id="subtitle">Your income, spending and budget performance in one place.</p></div><label class="month-picker" id="month-box">Month <input type="month" id="month"></label></div>
+<div id="view"></div>
+</div>
+</main>
+</div>
+<dialog id="transaction-dialog"><form id="transaction-form"><div class="dialog-head"><h2 id="transaction-heading">Add transaction</h2><button type="button" class="icon" id="close-transaction" aria-label="Close">×</button></div>
+<div class="form-grid"><label>Type<select id="tx-type"><option value="expense">Expense</option><option value="income">Income</option><option value="transfer">Transfer</option></select></label><label>Date<input id="tx-date" type="date" required></label></div>
+<label>Description<input id="tx-description" maxlength="160" required placeholder="e.g. Grocery market"></label><div class="form-grid"><label>Amount<input id="tx-amount" inputmode="decimal" required placeholder="0.00"></label><label>Category<select id="tx-category"></select></label></div>
+<label>Notes<textarea id="tx-notes" maxlength="500" placeholder="Optional details"></textarea></label><p id="tx-error" class="error" role="alert"></p><div class="dialog-actions"><button type="button" id="delete-transaction" class="danger" hidden>Delete</button><button type="button" id="cancel-transaction" class="secondary">Cancel</button><button class="primary" type="submit">Save transaction</button></div></form></dialog>
+<dialog id="budget-dialog"><form id="budget-form"><div class="dialog-head"><h2 id="budget-heading">Set monthly budget</h2><button class="icon" type="button" id="close-budget" aria-label="Close">×</button></div><label>Category<select id="budget-category"></select></label><label>Monthly limit<input id="budget-amount" inputmode="decimal" required placeholder="0.00"></label><p id="budget-error" class="error" role="alert"></p><div class="dialog-actions"><button type="button" class="danger" id="delete-budget" hidden>Remove budget</button><button type="button" class="secondary" id="cancel-budget">Cancel</button><button class="primary" type="submit">Save budget</button></div></form></dialog>
+<input id="csv-file" type="file" accept=".csv,text/csv" hidden><input id="backup-file" type="file" accept=".json,application/json" hidden>
+<div id="toast" role="status" hidden></div>
+<script type="module" src="app.js"></script>
+</body></html>
